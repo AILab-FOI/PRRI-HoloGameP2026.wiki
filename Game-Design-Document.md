@@ -12,8 +12,20 @@
 
 <div align="left">
 
-**Tim: G1P2**  
 **Kolegij: Platforme za razvoj računalnih igara**
+
+**Tim: G1P2** 
+
+**Članovi:**
+- Lovro Đurđević
+- Bartol Juraga
+- Petra Knežević
+- Fran Lesjak
+- Karlo Tukša
+- Lorna Zbodulja
+- Jakov Zoričić
+
+
 
 </div>
 
