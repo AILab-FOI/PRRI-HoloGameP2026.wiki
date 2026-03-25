@@ -59,7 +59,7 @@ Razviti funkcionalnu 3D platformer igru u steampunk stilu prilagođenu prikazu n
 
 Za umetanje gantograma u GitHub Wiki koristi:
 
-`![Gantogram](images/gantogram.png)`
+`![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)`
 
 ---
 
