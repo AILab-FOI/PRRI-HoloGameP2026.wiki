@@ -87,7 +87,7 @@ Razviti funkcionalnu 3D platformer igru u steampunk stilu prilagođenu prikazu n
 | GitHub repozitorij | [PoveznicaNaGitHubRepo](https://github.com/AILab-FOI/PRRI-HoloGameP2026) |
 | Stranica za objavu igre |[PoveznicaNaItch.io](https://ailab-foi.itch.io/prri-hologamep2026) |
 | Prezentacija | Završno izlaganje o procesu razvoja i rezultatu projekta |
-| GDD | [PoveznicaNaGDD]() |
+| GDD | [PoveznicaNaGDD](https://github.com/AILab-FOI/PRRI-HoloGameP2026/wiki/Game-Design-Document) |
 
 ---
 
