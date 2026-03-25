@@ -55,11 +55,10 @@ Razviti funkcionalnu 3D platformer igru u steampunk stilu prilagođenu prikazu n
 
 ## Gantogram
 
+
+![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)
 **Slika 1.** Gantogram projekta za izradu igre Revolution, vlastita izrada u alatu Canva.
 
-Za umetanje gantograma u GitHub Wiki koristi:
-
-`![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)`
 
 ---
 
@@ -69,7 +68,7 @@ Za umetanje gantograma u GitHub Wiki koristi:
 |---|---|---|
 | 2-3 | Inicijalno planiranje projekta | Definiranje koncepta igre, analiza zahtjeva projekta i platforme (Pepper’s Ghost), raspodjela uloga u timu te izrada projektnog plana. |
 | 3 | Prezentiranje i predaja projektnog plana | Prezentacija i predaja projektnog plana. |
-| 3-6 | Analiza i prilagodba prototipa | Upoznavanje s postojećim prototipom iz repozitorija, analiza postojećih funkcionalnosti, definiranje potrebnih izmjena, izrada osnovnih scena, prilagodba i implementacija osnovnih mehanika te početno testiranje prikaza na piramidalnom zaslonu. |
+| 3-4 | Analiza i prilagodba prototipa | Upoznavanje s postojećim prototipom iz repozitorija, analiza postojećih funkcionalnosti, definiranje potrebnih izmjena, izrada osnovnih scena, prilagodba i implementacija osnovnih mehanika te početno testiranje prikaza na piramidalnom zaslonu. |
 | 3-11 | Testiranje i ispravljanje pogrešaka | Kontinuirano testiranje igre, identificiranje i ispravljanje bugova te optimizacija performansi tijekom razvoja. |
 | 3-11 | Izrada GDD-a | Kontinuirano pisanje i nadopunjavanje Game Design Documenta (GDD). |
 | 6-11 | Glavna implementacija | Razvoj i nadogradnja funkcionalnosti igre, implementacija dodatnih mehanika, upravljanja putem mobilnog uređaja te integracija svih komponenti sustava. |
@@ -85,10 +84,10 @@ Za umetanje gantograma u GitHub Wiki koristi:
 | Izlaz | Opis |
 |---|---|
 | Igra | Revolution - potpuno funkcionalna verzija igre spremna za igranje |
-| GitHub repozitorij | PoveznicaNaGithub |
-| Stranica za objavu igre | PoveznicaNaItch.io |
+| GitHub repozitorij | [PoveznicaNaGitHubRepo](https://github.com/AILab-FOI/PRRI-HoloGameP2026) |
+| Stranica za objavu igre |[PoveznicaNaItch.io](https://ailab-foi.itch.io/prri-hologamep2026 |
 | Prezentacija | Završno izlaganje o procesu razvoja i rezultatu projekta |
-| GDD | PoveznicaNaGameDesignDocument |
+| GDD | [PoveznicaNaGDD]() |
 
 ---
 
