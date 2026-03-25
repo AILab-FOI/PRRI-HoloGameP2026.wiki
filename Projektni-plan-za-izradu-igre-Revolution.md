@@ -71,8 +71,8 @@ Razviti funkcionalnu 3D platformer igru u steampunk stilu prilagođenu prikazu n
 | 3-4 | Analiza i prilagodba prototipa | Upoznavanje s postojećim prototipom iz repozitorija, analiza postojećih funkcionalnosti, definiranje potrebnih izmjena, izrada osnovnih scena, prilagodba i implementacija osnovnih mehanika te početno testiranje prikaza na piramidalnom zaslonu. |
 | 3-11 | Testiranje i ispravljanje pogrešaka | Kontinuirano testiranje igre, identificiranje i ispravljanje bugova te optimizacija performansi tijekom razvoja. |
 | 3-11 | Izrada GDD-a | Kontinuirano pisanje i nadopunjavanje Game Design Documenta (GDD). |
-| 6-11 | Glavna implementacija | Razvoj i nadogradnja funkcionalnosti igre, implementacija dodatnih mehanika, upravljanja putem mobilnog uređaja te integracija svih komponenti sustava. |
-| 6-11 | Dizajn (3D i UI/UX) | Izrada i prilagodba 3D modela, okruženja i vizualnog identiteta igre u steampunk stilu te dizajn korisničkog sučelja. |
+| 4-11 | Glavna implementacija | Razvoj i nadogradnja funkcionalnosti igre, implementacija dodatnih mehanika, upravljanja putem mobilnog uređaja te integracija svih komponenti sustava. |
+| 4-11 | Dizajn (3D i UI/UX) | Izrada i prilagodba 3D modela, okruženja i vizualnog identiteta igre u steampunk stilu te dizajn korisničkog sučelja. |
 | 8-11 | Zvuk i glazba | Izrada, odabir i implementacija zvučnih efekata i glazbe te njihovo usklađivanje s gameplayem. |
 | 10-11 | Izrada prezentacije i priprema igrice za objavu | Dovršavanje GitHub repozitorija, finalizacija dokumentacije, izrada itch.io stranice i priprema završne prezentacije. |
 | 12 | Prezentacija projekta | Predstavljanje igre, procesa razvoja i rezultata projekta. |
