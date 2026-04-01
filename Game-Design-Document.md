@@ -286,7 +286,7 @@ Ovdje navedi zahtjeve ako su primjenjivi.
 
 ## Ključne točke
 
-![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)
+![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/assets/docs/Dokumentacija/Gantogram%20-%20PRRI.png)
 **Slika ?.** Gantogram projekta za izradu igre Revolution, vlastita izrada u alatu Canva.
 
 | Tjedan | Aktivnost | Opis |
