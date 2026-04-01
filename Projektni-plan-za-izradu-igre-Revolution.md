@@ -56,7 +56,7 @@ Razviti funkcionalnu 3D platformer igru u steampunk stilu prilagođenu prikazu n
 ## Gantogram
 
 
-![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)
+![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/assets/docs/Dokumentacija/Gantogram%20-%20PRRI.png)
 **Slika 1.** Gantogram projekta za izradu igre Revolution, vlastita izrada u alatu Canva.
 
 
