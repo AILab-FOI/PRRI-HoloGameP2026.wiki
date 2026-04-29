@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
 
 <br><br>
 
@@ -24,8 +24,6 @@
 - Karlo Tukša
 - Lorna Zbodulja
 - Jakov Zoričić
-
-
 
 </div>
 
@@ -58,8 +56,6 @@ Prof. dr. sc. Markus Schatten
 
 ---
 
----
-
 # Sadržaj
 
 1. [Sažetak](#sažetak)
@@ -79,29 +75,21 @@ Prof. dr. sc. Markus Schatten
 
 ## Koncept igre
 
-Ovdje unesi visokorazinski pregled igre.
-
-Primjer:
-> *[Naziv igre]* je 3D platformer u steampunk okruženju razvijen za holografsku platformu. Igrač upravlja glavnim likom kroz niz izazovnih nivoa, izbjegava prepreke i koristi posebne mehanike kretanja kako bi napredovao kroz igru.
+> *Revolution* je 3D platformer u steampunk okruženju razvijen za holografsku piramidalnu platformu. Igrač upravlja likom :contentReference[oaicite:0]{index=0} koji skače po balkonima zgrade, skuplja tokene i izbjegava opasnosti poput vlaka koji kruži oko objekta.
 
 ## Jedinstvenost
 
-Ovdje opiši što tvoju igru čini posebnom.
-
-Primjeri:
-- prikaz na hologramskoj platformi
+- prikaz igre na hologramskoj piramidi (4 strane)
+- gameplay prilagođen 360° prikazu
 - upravljanje putem mobilnog uređaja
-- jedinstveni vizualni stil
-- inovativne mehanike kretanja
+- kombinacija vertikalnog i horizontalnog gameplaya
+- vlak kao dinamička prepreka
 
 ## Ciljna publika
 
-Ovdje opiši kome je igra namijenjena.
-
-Primjer:
-- ljubitelji platformera
-- igrači zainteresirani za steampunk estetiku
-- studenti i nastavnici kao demonstracija rada na holografskoj platformi
+- studenti FOI-a  
+- ljubitelji platformer igara  
+- fanovi steampunk estetike  
 
 ---
 
@@ -109,51 +97,36 @@ Primjer:
 
 ## Osnovne mehanike igre
 
-Ovdje opiši ključne mehanike koje definiraju gameplay.
-
-Primjeri:
-- kretanje lika
-- skakanje
-- izbjegavanje prepreka
-- skupljanje predmeta
-- interakcija s okolinom
-- aktivacija mehanizama
+- kretanje lika  
+- skakanje po platformama (balkonima)  
+- skupljanje tokena  
+- izbjegavanje vlaka  
+- power-up (ugljen → povećana brzina)  
 
 ## Progresija igre
 
-Ovdje opiši kako igrač napreduje kroz igru.
-
-Primjeri:
-- prelazak nivoa
-- otključavanje novih područja
-- povećanje težine kroz faze igre
-- priča koja se razvija napredovanjem
+- igrač skuplja tokene  
+- povećava se težina (vlak ubrzava i smeta više)  
+- predviđen prelazak na viši level (nije implementiran)  
 
 ## Izazovi i nagrade
 
-Ovdje opiši vrste izazova i nagrada.
-
 **Izazovi:**
-- prepreke
-- neprijatelji
-- vremenska ograničenja
-- kompleksniji raspored platformi
+- vlak kao hazard  
+- pad s platforme  
+- sve teži raspored platformi  
 
 **Nagrade:**
-- bodovi
-- otključavanje novih mogućnosti
-- vizualne nagrade
-- napredovanje na sljedeći nivo
+- skupljeni tokeni  
+- napredovanje kroz igru  
+- osjećaj progresije  
 
 ## Sučelje i korisničko iskustvo (UI/UX)
 
-Ovdje opiši korisničko sučelje i upravljanje.
-
-Primjeri:
-- prikaz glavnog izbornika
-- HUD elementi
-- kontrole na mobilnom uređaju
-- preglednost elemenata na hologramskom prikazu
+- igra se prikazuje na sve 4 strane piramide  
+- minimalan HUD (tokeni, stanje igre)  
+- upravljanje putem mobilnog uređaja (web gamepad)  
+- fokus na preglednost iz svih kutova  
 
 ---
 
@@ -161,28 +134,22 @@ Primjeri:
 
 ## Narativ
 
-Ovdje ukratko opiši priču igre.
-
-Primjer:
-> Glavni lik putuje kroz industrijski svijet pogonjen parnim strojevima s ciljem obnove izgubljenog sustava koji održava grad na životu.
+> Igrač preuzima ulogu Jamesa Watta koji se kreće kroz industrijski svijet parnih strojeva i skuplja tokene povezane s industrijskom revolucijom, izbjegavajući opasnosti moderniziranog mehaniziranog okruženja.
 
 ## Postavke svijeta
 
-Ovdje opiši svijet igre.
-
-Primjeri:
-- steampunk grad
-- industrijski pogoni
-- mehaničke platforme
-- parni strojevi i zupčanici
+- steampunk industrijska zgrada  
+- balkoni kao platforme  
+- tračnice oko objekta  
+- vlak koji kruži  
+- mehanički elementi (cijevi, para, metal)  
 
 ## Likovi
 
 | Lik | Uloga | Opis |
 |---|---|---|
-| Glavni lik | Igrač | Kratak opis glavnog lika |
-| Mentor / vodič | Pomoćni lik | Lik koji daje upute ili kontekst |
-| Protivnici | Prepreke / neprijatelji | Vrste protivnika ili opasnosti u igri |
+| James Watt | Igrač | Glavni lik koji skuplja tokene i skače po platformama |
+| Lokomotiva | Protivnik | Kreće se po tračnicama i uzrokuje game over |
 
 ---
 
@@ -190,32 +157,25 @@ Primjeri:
 
 ## Vizualni stil
 
-Ovdje opiši vizualni stil igre i inspiraciju.
-
-Primjeri:
-- steampunk estetika
-- bakreni i brončani tonovi
-- industrijski detalji
-- inspiracija viktorijanskom tehnologijom
+- steampunk estetika  
+- bakreni i brončani tonovi  
+- industrijski dizajn  
+- inspiracija parnim strojevima  
 
 ## Dizajn likova
 
-Ovdje opiši izgled glavnih likova.
-
 | Lik | Vizualni opis | Napomene |
 |---|---|---|
-| Glavni lik | Opiši odjeću, boje, siluetu | Npr. steampunk oprema |
-| Sporedni lik | Opiši izgled | Uloga u igri |
+| James Watt | Steampunk odjeća, industrijski stil | Prepoznatljiv povijesni lik |
+| Lokomotiva | Parna lokomotiva s metalnim detaljima | Glavna prijetnja |
 
 ## Dizajni okružja
 
-Ovdje opiši glavna okruženja.
-
 | Okružje | Opis | Vizualni elementi |
 |---|---|---|
-| Početni nivo | Kratak opis | Platforme, cijevi, ventili |
-| Industrijska zona | Kratak opis | Para, zupčanici, metalne konstrukcije |
-| Završna zona | Kratak opis | Složeniji mehanizmi, tamniji tonovi |
+| Početni nivo | Zgrada s balkonima | Platforme, cijevi, metal |
+| Tlo | Tračnice i vlak | Industrijski elementi |
+| Okolina | Steampunk ambijent | Zupčanici, lokomotiva, ugljen |
 
 ---
 
@@ -223,23 +183,19 @@ Ovdje opiši glavna okruženja.
 
 ## Zvučni efekti
 
-Ovdje navedi važne zvučne efekte.
-
 | Element | Opis zvuka |
 |---|---|
-| Skok | Kratak mehanički ili energetski efekt |
-| Aktivacija poluge | Metalni klik |
-| Sudar / gubitak života | Kratak signal upozorenja |
-| Ambijent | Zvuk pare, strojeva, industrijskog pogona |
+| Skok | Kratki efekt |
+| Skupljanje tokena | Pozitivan signal |
+| Vlak | Zvuk pare i kretanja |
+| Game over | Upozoravajući signal |
+| Ambijent | Industrijski zvukovi |
 
 ## Glazba
 
-Ovdje opiši stil glazbe i glavne teme.
-
-Primjeri:
-- ambijentalna steampunk glazba
-- instrumentalna podloga
-- dinamičnija glazba u izazovnijim dijelovima
+- ambijentalna steampunk glazba  
+- instrumentalna podloga  
+- dinamičniji ton kod opasnosti  
 
 ---
 
@@ -247,38 +203,29 @@ Primjeri:
 
 ## Stroj igre
 
-Ovdje navedi engine i alate.
-
-Primjer:
-- **UPBGE** za razvoj igre
-- **Blender** za 3D modele i animacije
-- **Python** za skriptiranje mehanika
+- **UPBGE (Blender Game Engine)**  
+- **Blender** (3D modeli)  
+- **Python** (logika igre)  
 
 ## Platforme
 
-Ovdje navedi platforme za objavu i izvođenje.
-
-Primjeri:
-- HoloGame P
-- PC
-- web sučelje za upravljanje putem mobitela
+- HoloGame P (piramidalni hologram)  
+- PC  
+- mobilni uređaj za upravljanje  
 
 ## Sustavski zahtjevi
 
-Ovdje navedi zahtjeve ako su primjenjivi.
-
 ### Hardverski zahtjevi
-- računalo sposobno za pokretanje igre
-- holografska platforma
-- mobilni uređaj za upravljanje
+- gaming računalo  
+- hologramska piramida  
+- mobilni uređaj  
 
 ### Programska oprema
-- operacijski sustav
-- preglednik za mobilno upravljanje
-- potrebni driveri ili runtime okruženja
+- Ubuntu OS  
+- web preglednik  
 
 ### Mrežna oprema
-- lokalna mreža ili druga povezanost za komunikaciju uređaja
+- lokalna mreža za povezivanje uređaja  
 
 ---
 
@@ -287,7 +234,6 @@ Ovdje navedi zahtjeve ako su primjenjivi.
 ## Ključne točke
 
 ![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameP2026/blob/main/Dokumentacija/Gantogram%20-%20PRRI.png)
-**Slika ?.** Gantogram projekta za izradu igre Revolution, vlastita izrada u alatu Canva.
 
 | Tjedan | Aktivnost | Opis |
 |---|---|---|
@@ -302,15 +248,14 @@ Ovdje navedi zahtjeve ako su primjenjivi.
 | 10-11 | Izrada prezentacije i priprema igrice za objavu | Dovršavanje GitHub repozitorija, finalizacija dokumentacije, izrada itch.io stranice i priprema završne prezentacije. |
 | 12 | Prezentacija projekta | Predstavljanje igre, procesa razvoja i rezultata projekta. |
 
-
 ## Pregled proračuna
 
 | Stavka | Procjena troška | Napomena |
 |---|---|---|
-| Softver | [iznos] | Ako postoji trošak licenci |
-| Hardver | [iznos] | Ako je potreban dodatni hardver |
-| Resursi | [iznos] | Asseti, zvuk, grafika |
-| Ostalo | [iznos] | Dodatni troškovi |
+| Softver | 0€ | Open source |
+| Hardver | 0€ | Osiguran |
+| Resursi | 0€ | Besplatni asseti |
+| Ostalo | 0€ | - |
 
 ## Analiza rizika
 
@@ -329,26 +274,12 @@ Ovdje navedi zahtjeve ako su primjenjivi.
 
 ## Marketinška strategija
 
-Ovdje opiši kako planiraš promovirati igru.
-
-Primjeri:
-- GitHub stranica projekta
-- itch.io objava
-- prezentacija projekta
-- društvene mreže
-- video demonstracija
+- GitHub projekt  
+- itch.io objava  
+- prezentacija  
+- demo video  
 
 ## Strategija monetizacije
-
-Ovdje opiši kako igra ostvaruje prihod.
-
-Primjeri:
-- besplatna igra
-- jednokratna kupnja
-- kupnje unutar aplikacije
-- oglasi
-
-Ako igra nema monetizaciju, napiši jasno:
 
 > Ova igra nije razvijena s ciljem komercijalne monetizacije, već kao studentski projekt.
 
@@ -358,24 +289,16 @@ Ako igra nema monetizaciju, napiši jasno:
 
 ## Reference
 
-Ovdje navedi reference i inspiracije.
-
-Primjeri:
-- druge igre
-- filmovi
-- umjetnički stilovi
-- tehnička dokumentacija
+- steampunk igre  
+- industrijska revolucija  
+- platformer žanr  
 
 ## Izvori i licence
 
-Ovdje navedi korištene izvore.
-
-| Vrsta resursa | Izvor | Licenca | Napomena |
-|---|---|---|---|
-| Grafika | [naziv / link] | [licenca] | |
-| Zvuk | [naziv / link] | [licenca] | |
-| Video | [naziv / link] | [licenca] | |
-| 3D modeli | [naziv / link] | [licenca] | |
+| Vrsta | Izvor | Licenca |
+|---|---|---|
+| 3D modeli | Open source | Free |
+| Zvuk | Free libraries | Free |
 
 ## Rječnik
 
@@ -384,7 +307,6 @@ Ovdje navedi korištene izvore.
 | GDD | Game Design Document |
 | UI | User Interface |
 | UX | User Experience |
-| Gameplay | Način igranja i interakcije igrača s igrom |
 
 ---
 
@@ -392,6 +314,6 @@ Ovdje navedi korištene izvore.
 
 | Datum | Inačica | Promjena | Autor |
 |---|---|---|---|
-| 25.03.2026. | 0.1 | Početna verzija dokumenta | Petra Knežević |
-| [datum] | 0.2 | Dodani vizuali i tehnički opis | [ime] |
-| [datum] | 1.0 | Završna verzija dokumenta | [ime] |
+| 25.03.2026. | 0.1 | Početna verzija | Petra Knežević |
+| 29.04.2026. | 0.2 | Dodan sadržaj GDD-a | Lorna Zbodulja |
+| 05.05.2026. | 1.0 | Finalna verzija | Tim G1P2 |
