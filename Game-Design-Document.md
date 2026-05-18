@@ -75,15 +75,14 @@ Prof. dr. sc. Markus Schatten
 
 ## Koncept igre
 
-> *Revolution* je 3D platformer u steampunk okruženju razvijen za holografsku piramidalnu platformu. Igrač upravlja likom :contentReference[oaicite:0]{index=0} koji skače po balkonima zgrade, skuplja tokene i izbjegava opasnosti poput vlaka koji kruži oko objekta.
+> *Revolution* je 3D platformer u steampunk okruženju razvijen za holografsku piramidalnu platformu. Igrač upravlja likom koji skače po balkonima zgrade, skuplja tokene i izbjegava opasnosti poput poda i vlaka koji kruži oko objekta.
 
 ## Jedinstvenost
 
 - prikaz igre na hologramskoj piramidi (4 strane)
 - gameplay prilagođen 360° prikazu
-- upravljanje putem mobilnog uređaja
 - kombinacija vertikalnog i horizontalnog gameplaya
-- vlak kao dinamička prepreka
+- vlak i pod kao prepreke
 
 ## Ciljna publika
 
@@ -99,14 +98,14 @@ Prof. dr. sc. Markus Schatten
 
 - kretanje lika  
 - skakanje po platformama (balkonima)  
-- skupljanje tokena  
-- izbjegavanje vlaka  
-- power-up (ugljen → povećana brzina)  
+- skupljanje zupčanika 
+- izbjegavanje vlaka 
+- izbjegavanje poda 
 
 ## Progresija igre
 
 - igrač skuplja tokene  
-- povećava se težina (vlak ubrzava i smeta više)  
+- ako padne na pod ili ga pregazi vlak - game over  
 - predviđen prelazak na viši level (nije implementiran)  
 
 ## Izazovi i nagrade
@@ -125,7 +124,6 @@ Prof. dr. sc. Markus Schatten
 
 - igra se prikazuje na sve 4 strane piramide  
 - minimalan HUD (tokeni, stanje igre)  
-- upravljanje putem mobilnog uređaja (web gamepad)  
 - fokus na preglednost iz svih kutova  
 
 ---
@@ -142,7 +140,7 @@ Prof. dr. sc. Markus Schatten
 - balkoni kao platforme  
 - tračnice oko objekta  
 - vlak koji kruži  
-- mehanički elementi (cijevi, para, metal)  
+ 
 
 ## Likovi
 
@@ -175,7 +173,7 @@ Prof. dr. sc. Markus Schatten
 |---|---|---|
 | Početni nivo | Zgrada s balkonima | Platforme, cijevi, metal |
 | Tlo | Tračnice i vlak | Industrijski elementi |
-| Okolina | Steampunk ambijent | Zupčanici, lokomotiva, ugljen |
+| Okolina | Steampunk ambijent | Zupčanici, lokomotiva |
 
 ---
 
@@ -248,14 +246,6 @@ Prof. dr. sc. Markus Schatten
 | 10-11 | Izrada prezentacije i priprema igrice za objavu | Dovršavanje GitHub repozitorija, finalizacija dokumentacije, izrada itch.io stranice i priprema završne prezentacije. |
 | 12 | Prezentacija projekta | Predstavljanje igre, procesa razvoja i rezultata projekta. |
 
-## Pregled proračuna
-
-| Stavka | Procjena troška | Napomena |
-|---|---|---|
-| Softver | 0€ | Open source |
-| Hardver | 0€ | Osiguran |
-| Resursi | 0€ | Besplatni asseti |
-| Ostalo | 0€ | - |
 
 ## Analiza rizika
 
@@ -297,7 +287,12 @@ Prof. dr. sc. Markus Schatten
 
 | Vrsta | Izvor | Licenca |
 |---|---|---|
-| 3D modeli | Open source | Free |
+| 3D modeli - Glavni lik |[Poveznica](https://quaternius.com/packs/animatedmen.html) | CC0 1.0 Universal (CC0 1.0) |
+| 3D modeli - Vlak | [Poveznica](https://quaternius.com/packs/modulartrain.html) | CC0 1.0 Universal (CC0 1.0) |
+| 3D modeli - Zgrada | [Poveznica](https://quaternius.com/packs/buildings.html) | CC0 1.0 Universal (CC0 1.0) |
+| 3D modeli - Zupčanici (no changes were made) | [Poveznica](https://sketchfab.com/3d-models/a-collection-of-gears-537115ce90a04e9e9c2ad3255f9c85c8) | CC BY 4.0 |
+| 3D modeli - Tračnice | [Poveznica](https://quaternius.com/packs/modulartrain.html) | CC0 1.0 Universal (CC0 1.0) |
+| 3D modeli - Platforme | Vlastita izrada | CC0 1.0 Universal (CC0 1.0) |
 | Zvuk | Free libraries | Free |
 
 ## Rječnik
@@ -316,4 +311,5 @@ Prof. dr. sc. Markus Schatten
 |---|---|---|---|
 | 25.03.2026. | 0.1 | Početna verzija | Petra Knežević |
 | 29.04.2026. | 0.2 | Dodan sadržaj GDD-a | Lorna Zbodulja |
+| 18.05.2026. | 0.2 | Dodani izvori i licence 3D modela | Petra Knežević |
 | 05.05.2026. | 1.0 | Finalna verzija | Tim G1P2 |
