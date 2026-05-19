@@ -183,11 +183,13 @@ Prof. dr. sc. Markus Schatten
 
 | Element | Opis zvuka |
 |---|---|
-| Skok | Kratki efekt |
-| Skupljanje tokena | Pozitivan signal |
-| Vlak | Zvuk pare i kretanja |
+| Main Menu | Industrijski zvukovi |
+| Level | Industrijski zvukovi |
+| Gear pickup | Pozitivan signal |
+| Train | Zvuk pare i kretanja |
+| Game win | Signal pobjede |
 | Game over | Upozoravajući signal |
-| Ambijent | Industrijski zvukovi |
+
 
 ## Glazba
 
@@ -293,7 +295,7 @@ Prof. dr. sc. Markus Schatten
 | 3D modeli - Zupčanici (no changes were made) | [Poveznica](https://sketchfab.com/3d-models/a-collection-of-gears-537115ce90a04e9e9c2ad3255f9c85c8) | CC BY 4.0 |
 | 3D modeli - Tračnice | [Poveznica](https://quaternius.com/packs/modulartrain.html) | CC0 1.0 Universal (CC0 1.0) |
 | 3D modeli - Platforme | Vlastita izrada | CC0 1.0 Universal (CC0 1.0) |
-| Zvuk | Free libraries | Free |
+| Zvuk | [Poveznica](https://pixabay.com/sound-effects/) | Pixabay Content License (royalty-free) |
 
 ## Rječnik
 
@@ -312,4 +314,4 @@ Prof. dr. sc. Markus Schatten
 | 25.03.2026. | 0.1 | Početna verzija | Petra Knežević |
 | 29.04.2026. | 0.2 | Dodan sadržaj GDD-a | Lorna Zbodulja |
 | 18.05.2026. | 0.2 | Dodani izvori i licence 3D modela | Petra Knežević |
-| 05.05.2026. | 1.0 | Finalna verzija | Tim G1P2 |
+| 19.05.2026. | 1.0 | Finalna verzija | Karlo Tukša i Jakov Zoričić |
